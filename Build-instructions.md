@@ -29,7 +29,7 @@ Version numbers of two following packages can be different if new version is rel
 * `PATH=$TURRIS_TOOLCHAIN/bin:$PATH`
 
 * `cd $TURRIS`
-* `git clone --depth 1 https://github.com/PatrikSamuelTauchim/OpenTTD.git`
+* `git clone --depth 1 https://github.com/Eskymak/OpenTTD.git`
 * `cd OpenTTD`
 
 Architecture can be different on your system, use `uname -m` to get yours
